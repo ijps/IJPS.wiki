@@ -1,0 +1,36 @@
+<body>
+<p align="center"><font color="#9900FF"><font size="+2"></font><font color="#9900FF"><font size="+2"></font></font><font size="+2"><strong>International Journal of Pharmacological Sciences (IJPS)</strong></font></font></h1></p>
+<h2><strong><font color="#CC6600">Scope & Topics</font></strong></h2>
+<p align="justify">International Journal of Pharmacological Sciences (IJPS) is a peer-reviewed, open access journal which focuses fundamental and applied pharmacological research. The journal documents practical and theoretical results which make a fundamental contribution for the development of applied pharmacological science research. This Journal aims to bring together researchers and practitioners in all Pharmacological Sciences aspects, including (but not limited to)</justify>
+<ul>
+<li>Behavioral pharmacology,</li>
+<li>Neuro pharmacology and analgesia</li>
+<li>Cardiovascular pharmacology</li>
+<li>Pulmonary</li>
+<li>Gastrointestinal and urogenital pharmacology</li>
+<li>Endocrine pharmacology</li>
+<li>Immunopharmacology and inflammation</li>
+<li>Molecular and cellular pharmacology</li>
+<li>Clinical pharmacology</li>
+<li>Drug discovery and development</li>
+<li>Experimental pharmacology</li>
+<li>Pharmacoepidemiology</li>
+<li>Pharmacogenomics</li>
+<li>Dosology and Pharmacognosy</li>
+<li>Neuropharmacology</li>
+<li>Toxicology</li>
+</ul>
+<h2><strong><font color="#CC6600">Important Dates</font></strong></h2>
+<p style="margin:0 auto; height:25px;">
+<p style="margin:0 auto; height:25px;">
+<p style="margin:0 auto; height:25px;">
+<table align="center" style="margin-top:-30px;font:normal 15px Trebuchet MS; line-height:23px">
+  <tr><td>Submission Deadline</td><td>:</td><td></td></tr>
+  <tr><td>Paper Status Notification</td><td>:</td><td> 
+</td></tr>
+  <tr><td>Final Manuscript Due</td><td>:</td><td></td></tr>
+<tr><td>Publication Date</td><td>:</td><td></td></tr></table>
+</body>
+</html>
+
+	
