@@ -30,7 +30,7 @@
   <tr><td>Paper Status Notification</td><td>:</td><td>January 20, 2014  
 </td></tr>
   <tr><td>Final Manuscript Due</td><td>:</td><td>January 31, 2014 </td></tr>
-<tr><td>Publication Date</td><td>:</td><td></td></tr></table>
+<tr><td>Publication Date</td><td>:</td><td>Determined by the Editor-in-Chief </td></tr></table>
 </body>
 </html>
 
