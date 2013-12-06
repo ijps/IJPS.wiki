@@ -22,7 +22,7 @@
 <li>Toxicology</li>
 </ul>
 <h3><strong><font color="#CC6600">Important Dates</font></strong></h3>
-<p style="margin:0 auto; height:25px;">December 20, 2013
+<p style="margin:0 gggggauto; height:25px;">
 <p style="margin:0 auto; height:25px;">
 <p style="margin:0 auto; height:25px;">
 <table align="center" style="margin-top:-30px;font:normal 15px Trebuchet MS; line-height:23px">
