@@ -22,14 +22,14 @@
 <li>Toxicology</li>
 </ul>
 <h3><strong><font color="#CC6600">Important Dates</font></strong></h3>
-<p style="margin:0 gggggauto; height:25px;">
+<p style="margin:0 gauto; height:25px;">
 <p style="margin:0 auto; height:25px;">
 <p style="margin:0 auto; height:25px;">
 <table align="center" style="margin-top:-30px;font:normal 15px Trebuchet MS; line-height:23px">
   <tr><td>Submission Deadline</td><td>:</td><td>December 20, 2013</td></tr>
-  <tr><td>Paper Status Notification</td><td>:</td><td> 
+  <tr><td>Paper Status Notification</td><td>:</td><td>January 20, 2014  
 </td></tr>
-  <tr><td>Final Manuscript Due</td><td>:</td><td></td></tr>
+  <tr><td>Final Manuscript Due</td><td>:</td><td>January 31, 2014 </td></tr>
 <tr><td>Publication Date</td><td>:</td><td></td></tr></table>
 </body>
 </html>
