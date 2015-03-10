@@ -29,7 +29,7 @@
   <tr><td>Submission Deadline</td><td>:</td><td><b>April 11, 2015 </b></td></tr>
   <tr><td>Paper Status Notification</td><td>:</td><td>May 15, 2015    
 </td></tr>
-  <tr><td>Final Manuscript Due</td><td>:</td><td>May 15, 2015 </td></tr>
+  <tr><td>Final Manuscript Due</td><td>:</td><td>May 22, 2015 </td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by the Editor-in-Chief </td></tr></table>
 </body>
 </html>
