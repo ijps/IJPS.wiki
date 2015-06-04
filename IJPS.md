@@ -26,10 +26,10 @@
 <p style="margin:0 auto; height:25px;">
 <p style="margin:0 auto; height:25px;">
 <table align="center" style="margin-top:-30px;font:normal 15px Trebuchet MS; line-height:23px">
-  <tr><td>Submission Deadline</td><td>:</td><td><b>June 01, 2015 </b></td></tr>
-  <tr><td>Paper Status Notification</td><td>:</td><td>July 01, 2015    
+  <tr><td>Submission Deadline</td><td>:</td><td><b>June 19, 2015 </b></td></tr>
+  <tr><td>Paper Status Notification</td><td>:</td><td>July 19, 2015    
 </td></tr>
-  <tr><td>Final Manuscript Due</td><td>:</td><td>July 08, 2015 </td></tr>
+  <tr><td>Final Manuscript Due</td><td>:</td><td>July 26, 2015 </td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by the Editor-in-Chief </td></tr></table>
 </body>
 </html>
