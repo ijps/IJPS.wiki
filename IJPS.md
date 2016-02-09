@@ -23,7 +23,7 @@
 <li>Toxicology</li>
 </ul>
 <h3>Paper Submission</h3>
-<p style="text-align: justify;">Authors are invited to submit papers for this journal through the <a href="http://wireilla.com/paper_submission/index.php" target="_blank"><b>Submission System</b></a>. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. For paper format download the template in this page.</p>
+<p style="text-align: justify;">Authors are invited to submit papers for this journal through the <a href="http://wireilla.com/paper_submission/index.php" target="_blank"><b>Submission System</b></a>.Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. For paper format download the template in this page.</p>
 <h3><strong><font color="#CC6600">Important Dates</font></strong></h3>
 <p style="margin:0 gauto; height:25px;">
 <p style="margin:0 auto; height:25px;">
