@@ -1,6 +1,7 @@
 <body>
 <h2>
 <p align="center"><font color="#9900FF"><font size="+2"></font><font color="#9900FF"><font size="+2"></font></font><font size="+2"><strong>International Journal of Pharmacological Sciences (IJPS)</strong></font></font></h2></p>
+<p style="text-align: justify;"><strong><a href="http://www.wireilla.com/medical/IJPS/index.html">http://www.wireilla.com/medical/IJPS/index.html</a></strong></p>
 <h3><strong><font color="#CC6600">Scope & Topics</font></strong></h3>
 <p align="justify">International Journal of Pharmacological Sciences (IJPS) is a peer-reviewed, open access journal which focuses fundamental and applied pharmacological research. The journal documents practical and theoretical results which make a fundamental contribution for the development of applied pharmacological science research. This Journal aims to bring together researchers and practitioners in all Pharmacological Sciences aspects, including (but not limited to)</justify>
 <ul>
