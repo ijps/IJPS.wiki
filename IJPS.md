@@ -29,12 +29,12 @@
 <p style="margin:0 auto; height:25px;">
 <p style="margin:0 auto; height:25px;">
 <table align="center" style="margin-top:-30px;font:normal 15px Trebuchet MS; line-height:23px">
-  <tr><td>Submission Deadline</td><td>:</td><td><b>December 08, 2018</b></td></tr>
+  <tr><td>Submission Deadline</td><td>:</td><td><b>January 12, 2019</b></td></tr>
   <tr><td>Paper Status Notification</td><td>:</td><td> 
-January 08, 2019    
+February 12, 2019    
 </td></tr>
   <tr><td>Final Manuscript Due</td><td>:</td><td>
-January 16, 2019</td></tr>
+February 20, 2019</td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by the Editor-in-Chief </td></tr></table>
 <h3>Contact Us:</h3>
 <p> Here’s where you can reach us:<a href="http://wireilla.com/paper_submission/index.php"> ijpsjournal@yahoo.com </a> or <a href="http://wireilla.com/paper_submission/index.php">ijpsjournal@wireilla.com</a></p>
