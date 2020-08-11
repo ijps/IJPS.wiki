@@ -34,7 +34,7 @@
 September 23, 2020
 </td></tr>
   <tr><td>Final Manuscript Due</td><td>:</td><td>
- Ocotber 01, 2020</td></tr>
+ October 01, 2020</td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by the Editor-in-Chief </td></tr></table>
 <h3>Contact Us:</h3>
 <p> Here’s where you can reach us:<a href="http://wireilla.com/paper_submission/index.php"> ijpsjournal@yahoo.com </a> or <a href="http://wireilla.com/paper_submission/index.php">ijpsjournal@wireilla.com</a></p>
